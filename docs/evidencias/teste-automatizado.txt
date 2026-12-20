@@ -1,0 +1,14 @@
+# Saída real de: python lab/testes/test_login.py
+# Mostra a falha na versão vulnerável e a mitigação na corrigida.
+
+test_injecao_e_barrada (__main__.VersaoCorrigida.test_injecao_e_barrada) ... ok
+test_login_legitimo_funciona (__main__.VersaoCorrigida.test_login_legitimo_funciona) ... ok
+test_senha_errada_e_recusada (__main__.VersaoCorrigida.test_senha_errada_e_recusada) ... ok
+test_senha_nao_fica_em_texto_puro (__main__.VersaoCorrigida.test_senha_nao_fica_em_texto_puro) ... ok
+test_injecao_burla_o_login (__main__.VersaoVulneravel.test_injecao_burla_o_login) ... ok
+test_login_legitimo_funciona (__main__.VersaoVulneravel.test_login_legitimo_funciona) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.375s
+
+OK
