@@ -40,7 +40,7 @@ Nenhum modelo foi treinado. O agente aprende pelo que está escrito em arquivos 
 ## ▶️ Como rodar o agente no harness (Hermes)
 
 1. Instale o Hermes pela [documentação oficial](https://hermes-agent.nousresearch.com/docs).
-2. Obtenha este repositório: `git clone https://github.com/SEU-USUARIO/dio-agent-seguranca.git`
+2. Obtenha este repositório: `git clone https://github.com/BrenoSilvano11/dio-agent-seguranca.git`
 3. Abra um terminal **dentro da pasta do projeto** e rode `hermes`.
 
 > ⚠️ Rode o `hermes` na pasta do projeto. Aberto em outro lugar, ele não encontra o `AGENTS.md` nem os arquivos da skill.
